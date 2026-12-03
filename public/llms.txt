@@ -1,0 +1,56 @@
+# Bolt Player
+
+> Bolt Player: streaming e reprodutor IPTV ultrarrápido com +35.000 canais, filmes de cinema, séries completas, futebol ao vivo e pay-per-view em 4K. Zero travamentos, ativação expressa e suporte no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://boltplayer.site/
+- **Marca / Serviço:** Bolt Player
+- **Título principal:** Bolt Player — O Reprodutor IPTV Ultrarrápido sem travar com +35.000 canais em 4K
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5562982658713
+
+## Planos e Preços (BRL)
+- **Bolt Player Mensal:** R$35
+- **Bolt Player Trimestral:** R$90
+- **Bolt Player Semestral:** R$170
+- **Bolt Player Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://boltplayer.site/)
+- [planos](https://boltplayer.site/planos)
+- [beneficios](https://boltplayer.site/beneficios)
+- [como funciona](https://boltplayer.site/como-funciona)
+- [teste](https://boltplayer.site/teste)
+- [faq](https://boltplayer.site/faq)
+- [blog](https://boltplayer.site/blog)
+- [contato](https://boltplayer.site/contato)
+- [politica de privacidade](https://boltplayer.site/politica-de-privacidade)
+- [termos de uso](https://boltplayer.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o Bolt Player e como funciona?** O Bolt Player é um reprodutor e plataforma de streaming IPTV de alta velocidade, projetado para carregar canais instantaneamente sem delay ou travamentos. Ao solicitar seu acesso via WhatsApp, você recebe as credenciais (Xtream Codes / M3U) com tutorial de instalação para começar a assistir em menos de 5 minutos.
+- **O Bolt Player realmente não trava em jogos de futebol?** Sim. A tecnologia do Bolt Player utiliza servidores CDN distribuídos estrategicamente pelo Brasil aliados à compressão avançada H.265 (HEVC). Isso reduz a latência da transmissão ao mínimo e impede congelamentos mesmo em clássicos e finais de campeonatos de grande audiência.
+- **Em quais dispositivos posso usar o Bolt Player?** O Bolt Player é compatível com os principais aparelhos do mercado: Smart TVs (Samsung Tizen, LG webOS, Roku TV e Android TV), TV Box, Amazon Fire TV Stick, smartphones e tablets Android e iOS, além de computadores Windows e Mac.
+- **Posso solicitar um teste grátis do Bolt Player?** Com certeza! Oferecemos um teste grátis sem burocracia para que você comprove na prática a velocidade de carregamento dos canais, a qualidade em 4K e a estabilidade da grade antes de decidir assinar qualquer plano.
+- **Como recebo o acesso e suporte após a contratação?** O atendimento e suporte do Bolt Player são realizados diretamente pelo WhatsApp. Assim que seu pedido é confirmado, você recebe login, senha, URL do servidor ou link M3U com tutorial ilustrado e acompanhamento humano para qualquer configuração.
+- **Quais são as formas de pagamento disponíveis?** Aceitamos Pix com liberação imediata em poucos segundos, cartões de crédito nas principais bandeiras e boleto bancário através de gateway 100% seguro.
+
+## Guias e Artigos do Blog
+- [Como Configurar o Bolt Player: Guia Completo Passo a Passo em 2026](https://boltplayer.site/blog/bolt-player-como-configurar-passo-a-passo)
+- [IPTV Sem Travar: Conheça os Servidores Ultrarrápidos do Bolt Player](https://boltplayer.site/blog/iptv-sem-travar-como-funciona-a-tecnologia-bolt-player)
+- [Futebol Ao Vivo Sem Delay: Como Assistir aos Jogos em Tempo Real no Bolt Player](https://boltplayer.site/blog/como-assistir-futebol-ao-vivo-sem-delay-no-bolt-player)
+- [IPTV 4K Ultra HD: Requisitos de Conexão e Desempenho no Bolt Player](https://boltplayer.site/blog/iptv-4k-ultra-hd-requisitos-de-internet-no-bolt-player)
+- [Como Instalar o Bolt Player na Smart TV: Samsung, LG, Roku e Android TV](https://boltplayer.site/blog/como-instalar-o-bolt-player-na-smart-tv)
+- [Melhores Players de IPTV para Smart TV e TV Box: Comparativo com o Bolt Player](https://boltplayer.site/blog/melhores-players-de-iptv-comparativo-bolt-player)
+- [lista m3u vs xtream codes qual usar no bolt player](https://boltplayer.site/blog/lista-m3u-vs-xtream-codes-qual-usar-no-bolt-player)
+- [tecnologia anti freeze e p2p no bolt player](https://boltplayer.site/blog/tecnologia-anti-freeze-e-p2p-no-bolt-player)
+- [bolt player no fire tv stick e tv box otimizacao](https://boltplayer.site/blog/bolt-player-no-fire-tv-stick-e-tv-box-otimizacao)
+- [teste gratis bolt player como solicitar no whatsapp](https://boltplayer.site/blog/teste-gratis-bolt-player-como-solicitar-no-whatsapp)
+- [quanto custa uma assinatura iptv no bolt player](https://boltplayer.site/blog/quanto-custa-uma-assinatura-iptv-no-bolt-player)
+
+## Contexto Completo
+- [Versão estendida](https://boltplayer.site/llms-full.txt)
