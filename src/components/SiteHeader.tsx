@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -63,7 +64,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="hidden lg:block">
-          <WhatsAppButton keyword="Bolt Player" label="Assinar Agora" size="sm" />
+          <WhatsAppButton keyword="Bolt Player" href={CHECKOUT_URL} label="Assinar Agora" size="sm" />
         </div>
 
         <button
@@ -91,7 +92,7 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <WhatsAppButton keyword="Bolt Player" label="Assinar Agora" className="mt-3 w-full" />
+            <WhatsAppButton keyword="Bolt Player" href={CHECKOUT_URL} label="Assinar Agora" className="mt-3 w-full" />
           </nav>
         </div>
       )}
