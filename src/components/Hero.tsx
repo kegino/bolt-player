@@ -1,6 +1,7 @@
 import { Star, ShieldCheck, Zap } from "lucide-react";
 import heroBg from "@/assets/hero-bg.webp";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 export function Hero() {
   return (
@@ -46,6 +47,7 @@ export function Hero() {
           />
           <WhatsAppButton
             keyword="Assinatura Bolt Player"
+            href={CHECKOUT_URL}
             label="Ver Planos e Assinar"
             variant="primary"
             size="lg"
