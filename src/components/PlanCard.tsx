@@ -1,3 +1,4 @@
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Star } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { cn } from "@/lib/utils";
@@ -27,9 +28,9 @@ export const PLAN_FEATURES = [
 
 export const PLANS: Plan[] = [
   { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso completo", keyword: "Plano Mensal Bolt Player" },
-  { id: "trimestral", name: "Trimestral", price: "R$90", period: "3 meses de acesso (R$30/mês)", keyword: "Plano Trimestral Bolt Player" },
+  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso (R$33,33/mês)", keyword: "Plano Trimestral Bolt Player" },
   { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso (R$28/mês)", keyword: "Plano Semestral Bolt Player" },
-  { id: "anual", name: "Anual", price: "R$280", period: "12 meses de acesso (R$23/mês)", keyword: "Plano Anual Bolt Player", featured: true, badge: "Melhor Custo-Benefício" },
+  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso (R$25/mês)", keyword: "Plano Anual Bolt Player", featured: true, badge: "Melhor Custo-Benefício" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {
@@ -65,7 +66,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-7 flex flex-col gap-2.5">
-        <WhatsAppButton
+        <WhatsAppButton href={CHECKOUT_URL}
           keyword={plan.keyword}
           label="Assinar Plano Agora"
           variant={plan.featured ? "primary" : "whatsapp"}
