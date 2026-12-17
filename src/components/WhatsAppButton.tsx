@@ -6,7 +6,6 @@ interface Props {
   href?: string;
   keyword?: string;
   /** Quando informado, o botão usa este link em vez do WhatsApp (ex.: checkout de assinatura). */
-  href?: string;
   label: string;
   variant?: "primary" | "secondary" | "whatsapp" | "ghost";
   size?: "sm" | "md" | "lg";
@@ -33,7 +32,6 @@ const sizes = {
 export function WhatsAppButton({
   href,
   keyword = "Bolt Player",
-  href,
   label,
   variant = "primary",
   size = "md",
